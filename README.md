@@ -16,6 +16,14 @@
 
 ---
 
+### Featured Projects
+
+- **[mini-figma-editor](https://github.com/Sagudelo01/mini-figma-editor)** — A browser-based visual editor inspired by Figma: create, move and style shapes on a canvas. [Live demo](https://mini-figma-editor.vercel.app/)
+- **[TaskFlow](https://github.com/Sagudelo01/task-flow)** — A minimal task manager with priorities, filters, real-time progress and a light/dark theme. [Live demo](https://task-flow-gamma-nine.vercel.app/)
+- **[XenPlay](https://github.com/Sagudelo01/gaming-dashboard)** — A League of Legends dashboard with champions, skins by rarity, mastery and match history. [Live demo](https://gaming-dashboard-pearl.vercel.app/)
+
+---
+
 ### Tech Stack
 
 <p align="center">
