@@ -12,22 +12,22 @@
 - Comfortable end-to-end: REST APIs, authentication and relational databases (MySQL, Supabase / Postgres).
 - Currently sharpening advanced React patterns, Next.js and web performance.
 - I also teach web development to new developers.
-- 📫 andresagudelolon2003@gmail.com — Pereira, Colombia
+- andresagudelolon2003@gmail.com — Pereira, Colombia
 
 ---
 
 ### Featured Projects
 
+- **[Vigil](https://github.com/Sagudelo01/vigil)** — Static code analyzer for JavaScript and TypeScript with a CLI and a web interface that finds security issues and likely bugs. [Live demo](https://vigil-iota-rouge.vercel.app)
+- **[Reto Factus](https://github.com/Sagudelo01/reto-factus)** — Electronic invoicing app built with Laravel on top of the Factus API: create, validate and download invoices. [Live demo](https://reto-factus-zcps.onrender.com)
 - **[mini-figma-editor](https://github.com/Sagudelo01/mini-figma-editor)** — A browser-based visual editor inspired by Figma: create, move and style shapes on a canvas. [Live demo](https://mini-figma-editor.vercel.app/)
-- **[TaskFlow](https://github.com/Sagudelo01/task-flow)** — A minimal task manager with priorities, filters, real-time progress and a light/dark theme. [Live demo](https://task-flow-gamma-nine.vercel.app/)
-- **[XenPlay](https://github.com/Sagudelo01/gaming-dashboard)** — A League of Legends dashboard with champions, skins by rarity, mastery and match history. [Live demo](https://gaming-dashboard-pearl.vercel.app/)
 
 ---
 
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,laravel,php,supabase,mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,laravel,php,supabase,mysql,docker,git,github,vscode" />
 </p>
 
 ---
