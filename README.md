@@ -28,7 +28,7 @@
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,laravel,php,supabase,mysql,docker,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,laravel,php,python,django,flask,fastapi,supabase,mysql,docker,git,github,vscode" />
 </p>
 
 ---
