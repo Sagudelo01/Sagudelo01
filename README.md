@@ -12,6 +12,7 @@
 - Comfortable end-to-end: REST APIs, authentication and relational databases (MySQL, Supabase / Postgres).
 - Currently sharpening advanced React patterns, Next.js and web performance.
 - I also teach web development to new developers.
+- Several months training and evaluating AI models: prompt writing, response comparison and data annotation.
 - andresagudelolon2003@gmail.com — Pereira, Colombia
 
 ---
