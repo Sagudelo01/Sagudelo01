@@ -32,6 +32,8 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,laravel,php,python,django,flask,fastapi,supabase,mysql,docker,git,github,vscode" />
 </p>
 
+<p align="center">Testing and quality: pytest, ruff, mypy</p>
+
 ---
 
 ### GitHub Stats
