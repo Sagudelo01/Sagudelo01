@@ -21,6 +21,7 @@
 
 - **[Vigil](https://github.com/Sagudelo01/vigil)** — Static code analyzer for JavaScript and TypeScript with a CLI and a web interface that finds security issues and likely bugs. [Live demo](https://vigil-iota-rouge.vercel.app)
 - **[Reto Factus](https://github.com/Sagudelo01/reto-factus)** — Electronic invoicing app built with Laravel on top of the Factus API: create, validate and download invoices. [Live demo](https://reto-factus-zcps.onrender.com)
+- **[annolint](https://github.com/Sagudelo01/annolint)** — Command-line tool and Python library that audits labeled and annotated datasets for quality issues and produces a scored report. [PyPI](https://pypi.org/project/annolint/)
 - **[mini-figma-editor](https://github.com/Sagudelo01/mini-figma-editor)** — A browser-based visual editor inspired by Figma: create, move and style shapes on a canvas. [Live demo](https://mini-figma-editor.vercel.app/)
 
 ---
